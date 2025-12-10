@@ -1,0 +1,9 @@
+<dict>
+    <!-- Your existing keys -->
+    
+    <key>NSMicrophoneUsageDescription</key>
+    <string>This app needs microphone access to recognize your speech for learning</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>This app needs speech recognition to help you learn words</string>
+    
+</dict>

@@ -1,0 +1,97 @@
+{
+  "learning_content": {
+    "alphabet": [
+      {
+        "id": "a1",
+        "letter": "A",
+        "word": "Apple",
+        "image_path": "assets/images/apple.png",
+        "audio_path": "assets/audio/apple.mp3",
+        "difficulty": 1,
+        "category": "alphabet"
+      },
+      {
+        "id": "b1",
+        "letter": "B",
+        "word": "Ball",
+        "image_path": "assets/images/ball.png",
+        "audio_path": "assets/audio/ball.mp3",
+        "difficulty": 1,
+        "category": "alphabet"
+      },
+      {
+        "id": "c1",
+        "letter": "C",
+        "word": "Cat",
+        "image_path": "assets/images/cat.png",
+        "audio_path": "assets/audio/cat.mp3",
+        "difficulty": 1,
+        "category": "alphabet"
+      }
+    ],
+    "numbers": [
+      {
+        "id": "n1",
+        "number": "1",
+        "word": "One",
+        "image_path": "assets/images/one.png",
+        "audio_path": "assets/audio/one.mp3",
+        "difficulty": 1,
+        "category": "numbers"
+      },
+      {
+        "id": "n2",
+        "number": "2",
+        "word": "Two",
+        "image_path": "assets/images/two.png",
+        "audio_path": "assets/audio/two.mp3",
+        "difficulty": 1,
+        "category": "numbers"
+      },
+      {
+        "id": "n3",
+        "number": "3",
+        "word": "Three",
+        "image_path": "assets/images/three.png",
+        "audio_path": "assets/audio/three.mp3",
+        "difficulty": 1,
+        "category": "numbers"
+      }
+    ],
+    "simple_objects": [
+      {
+        "id": "o1",
+        "word": "House",
+        "image_path": "assets/images/house.png",
+        "audio_path": "assets/audio/house.mp3",
+        "difficulty": 2,
+        "category": "objects",
+        "description": "A place where people live"
+      },
+      {
+        "id": "o2",
+        "word": "Tree",
+        "image_path": "assets/images/tree.png",
+        "audio_path": "assets/audio/tree.mp3",
+        "difficulty": 2,
+        "category": "objects",
+        "description": "A tall plant with leaves"
+      },
+      {
+        "id": "o3",
+        "word": "Car",
+        "image_path": "assets/images/car.png",
+        "audio_path": "assets/audio/car.mp3",
+        "difficulty": 2,
+        "category": "objects",
+        "description": "A vehicle that moves on roads"
+      }
+    ]
+  },
+  "config": {
+    "max_attempts": 3,
+    "audio_enabled": true,
+    "visual_cues": true,
+    "celebration_sounds": true
+  }
+}
